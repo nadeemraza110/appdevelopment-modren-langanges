@@ -1,0 +1,6 @@
+{
+    "liveServer.settings.useLocalIp": true,
+    "liveServer.settings.proxy": {
+        "proxyUri": " 192.168.27.64"
+    }
+}

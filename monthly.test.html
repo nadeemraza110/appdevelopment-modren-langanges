@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>java number table</h1>
+    <div id="tableContainer">
+        <label for="number input">Enter your choiceable Number</label> 
+        <input type="your number" id="number input">
+        <button onclick="creattable()">creat table</button>
+    
+    </div>
+    <div id="output"></div>
+    <div id="number" ></div>
+    <script>
+        function creattable(){
+            var number = parseInt(document.getElementById("number input").value)
+            var table = "<table border='1'><tr><th>Multiplication Table of " + number + "</th></tr>";
+                for (var i = 1; i <= 10; i++) {
+        table += "<tr><td>" + number + " x " + i + " = " + (number * i) + "</td></tr>";
+    }
+    
+    table += "</table>";
+    
+    document.getElementById("output").innerHTML = table;
+        }
+
+    </script>
+    
+    
+</body>
+</html>

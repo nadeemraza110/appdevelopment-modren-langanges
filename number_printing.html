@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>java for loop</h1>
+    <div id="tableContainer">
+        <label for="numberInput">Enter a your choice able number:</label>
+        <input type="number" id="numberInput">
+        <button onclick="createTable()">Create Table</button>
+    </div>
+    <div id="output"></div>
+    <div id="number" ></div>
+    
+    
+    <script>
+        function newtable(){
+
+        }
+function createTable() {
+    var number = parseInt(document.getElementById("numberInput").value);
+    if(isNaN(number)) {
+        alert("Please enter a valid number.");
+        return;
+    }
+
+    var table = "<table border='1'><tr><th>Multiplication Table of " + number + "</th></tr>";
+    
+    for (var i = 1; i <= 10; i++) {
+        table += "<tr><td>" + number + " x " + i + " = " + (number * i) + "</td></tr>";
+    }
+    
+    table += "</table>";
+    
+    document.getElementById("output").innerHTML = table;
+}
+
+
+    </script>
+</body>
+</html>
